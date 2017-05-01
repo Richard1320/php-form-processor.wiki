@@ -40,7 +40,7 @@ Checks to see if the field is empty.
 
 **Extends:** [fieldBase](#fieldBase)
 
-**Field Types:** text
+**Field Types:** textarea
 
 **Template:** textarea.tpl.php
 
