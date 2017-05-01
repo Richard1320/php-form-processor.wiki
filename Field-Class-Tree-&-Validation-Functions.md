@@ -48,7 +48,7 @@ Checks to see if the field is empty.
 
 **Extends:** [fieldBase](#fieldBase)
 
-**Field Types:** text, email, password, anything `<input>` that is not file, radio, checkbox, or submit
+**Field Types:** text, email, password, anything `<input>` that is not file, radio or checkbox. Check [input types] for a full list
 
 **Template:** input_text.tpl.php
 
@@ -131,3 +131,5 @@ Cross-references the submitted value with the original list of options.
 **Field Types:** radio, checkbox
 
 **Template:** input_radio_checkbox.tpl.php
+
+[input types]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Input#Form_%3Cinput%3E_types
