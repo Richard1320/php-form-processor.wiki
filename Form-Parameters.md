@@ -15,7 +15,7 @@ $params['fields'] = $fields;
 $params['config'] = $config;
 $params['captcha'] = true;
 
-$form = $form = new Pfp\PhpFormProcessor\form($params);
+$form = new Pfp\PhpFormProcessor\form($params);
 ```
 
 ### Fields
