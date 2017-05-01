@@ -1,6 +1,3 @@
-Public Methods
-===================
-
 There are various methods you can call from the form instance.
 
 ### Render form
