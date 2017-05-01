@@ -67,7 +67,7 @@ Everything extends from the `fieldBase` class.
 
 | Parameter | Accepted Values | Default |  Functionality | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| maxsize | integer | false | max filesize of uploaded file | This amount is in bytes. 1MB = 1048600 bytes. |
+| maxsize | integer | 8388608 (8MB) | max filesize of uploaded file | This amount is in bytes. 1MB = 1048600 bytes. |
 | allowed_extensions | array | false | allowed file extensions | This only checks the extension. **Not sufficient for security without additional checks.** |
 
 ### <a name="fieldInputFileImage"></a>fieldInputFileImage
