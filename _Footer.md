@@ -1,0 +1,1 @@
+Copyright &copy; 2017 [Richard Hung](http://www.magicmediamuse.com/). All Rights Reserved.
