@@ -1,6 +1,3 @@
-Field Parameters
-===================
-
 Each field is its own object in the form, with its own set of parameters. These have to be passed to the form object at initialization as a multi-dimensional array.
 
 ```
