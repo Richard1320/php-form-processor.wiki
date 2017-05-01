@@ -24,13 +24,13 @@ Everything extends from the `fieldBase` class.
 
 **Template:** N/A
 
-**Validation: is_valid_type**
+**Validation: is valid type**
 
 Checks to see if the type of the value submitted is an array or string.
 
 This check is normally impossible to fail during normal use. If this fails, it is most likely a hack attempt.
 
-**Validation: is_filled_in**
+**Validation: is filled in**
 
 Checks to see if the field is empty.
 
