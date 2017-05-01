@@ -3,6 +3,34 @@ Field Parameters
 
 Each field is its own object in the form, with its own set of parameters. These have to be passed to the form object at initialization as a multi-dimensional array.
 
+```
+$fields = array();
+
+$fields['name'] = array(
+	'label'         => 'Name',
+	'type'          => 'text',
+	'required'      => true,
+	'name'          => 'name',
+	'default_value' => $name
+);
+
+$fields['email'] = array(
+	'label'         => 'Email',
+	'type'          => 'email',
+	'required'      => true,
+	'name'          => 'email',
+	'default_value' => $email
+);
+
+$fields['body'] = array(
+	'label'         => 'Message',
+	'type'          => 'textarea',
+	'required'      => true,
+	'name'          => 'body',
+	'default_value' => $body
+);
+```
+
 ### Current Core Class Tree
 
 Everything extends from the `fieldBase` class. 
