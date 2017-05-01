@@ -1,6 +1,3 @@
-Field Class Tree & Validation Functions
-===================
-
 The plugin was built with extensions in mind. This allows you to create your own custom fields displays and validation methods.
 
 ### Current Core Class Tree
