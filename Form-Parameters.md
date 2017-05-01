@@ -1,6 +1,3 @@
-Form Parameters
-===================
-
 The form initialization requires all the field parameters. Everything is passed as a multidimensional array.
 
 ```
