@@ -15,7 +15,7 @@ PHP Form Processor allows you to create forms on your website in minutes. It has
 PHP Form Processor is installed via Composer.
 
 ```
-composer require pfp/php_form_processor
+composer require pfp/php-form-processor
 ```
 
 ### <a name="initialize"></a>Initialization
