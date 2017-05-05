@@ -23,7 +23,7 @@ Everything extends from the `fieldBase` class.
 
 **Validation: is valid amount**
 
-Checks to see if the type of the value submitted is an array or string. Fields that have `multiple` enabled can be either strings or arrays. Fields that have `multiple` disabled can only be strings.
+Checks to see if the type of the value submitted is an array or string. Fields that have `multiple` enabled can be either strings or arrays. Fields that have `multiple` disabled and type is not checkbox can only be a string.
 
 **Validation: is filled in**
 
