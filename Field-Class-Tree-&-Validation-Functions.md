@@ -21,11 +21,9 @@ Everything extends from the `fieldBase` class.
 
 **Template:** N/A
 
-**Validation: is valid type**
+**Validation: is valid amount**
 
-Checks to see if the type of the value submitted is an array or string.
-
-This check is normally impossible to fail during normal use. If this fails, it is most likely a hack attempt.
+Checks to see if the type of the value submitted is an array or string. Fields that have `multiple` enabled can be either strings or arrays. Fields that have `multiple` disabled can only be strings.
 
 **Validation: is filled in**
 
