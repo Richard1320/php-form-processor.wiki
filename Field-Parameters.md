@@ -48,15 +48,15 @@ Everything extends from the `fieldBase` class.
 
 | Parameter | Accepted Values | Default |  Functionality | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| name | string | empty | name attribute of field |  |
-| required | boolean | false | require data for field |  |
-| label | string | empty | label for field |  |
-| classes | array | empty | array of classes to add to the **wrapper div** |  |
-| f_classes | array | empty | array of classes to add to the **input element** |  |
-| attributes | array | empty | extra attributes to add to the input element | Array item key is the attribute name |
-| default_value | string or array | empty | default value of field | Form submissions are saved in the `$_SESSION` superglobal in case of errors. You can loop those previous values to set as default. |
-| description | string | empty | helpful description text that displays beside the field |  |
-| multiple | boolean | false | allow multiple values for submission | For input elements, the length of default value array is the number of input elements displayed |
+| name | string | empty | Name attribute of field |  |
+| required | boolean | false | Require data for field |  |
+| label | string | empty | Label for field |  |
+| classes | array | empty | Array of classes to add to the **wrapper div** |  |
+| f_classes | array | empty | Array of classes to add to the **input element** |  |
+| attributes | array | empty | Extra attributes to add to the input element | Array item key is the attribute name. Array item value is the attribute value. |
+| default_value | string or array | empty | Default value of field | Form submissions are saved in the `$_SESSION` superglobal in case of errors. You can loop those previous values to set as default. |
+| description | string | empty | Helpful description text that displays beside the field |  |
+| multiple | boolean | false | Allow multiple values for submission | For input elements, the length of default value array is the number of input elements displayed. |
 | type | text | select, textarea, or any of the [input types] |  |  |
 
 ### <a name="fieldTextarea"></a>fieldTextarea
@@ -77,7 +77,7 @@ Everything extends from the `fieldBase` class.
 
 | Parameter | Accepted Values | Default |  Functionality | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| maxlength | integer | false | maximum number of characters in submitted value |  |
+| maxlength | integer | false | Maximum number of characters in submitted value |  |
 
 ### <a name="fieldInputFile"></a>fieldInputFile
 
@@ -89,8 +89,8 @@ Everything extends from the `fieldBase` class.
 
 | Parameter | Accepted Values | Default |  Functionality | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| maxsize | integer | 8388608 (8MB) | max filesize of uploaded file | This amount is in bytes. 1MB = 1048600 bytes. |
-| allowed_extensions | array | false | allowed file extensions | This only checks the extension. **Not sufficient for security without additional checks.** |
+| maxsize | integer | 8388608 (8MB) | Max filesize of uploaded file | This amount is in bytes. 1MB = 1048600 bytes. |
+| allowed_extensions | array | false | Allowed file extensions | This only checks the extension. **Not sufficient for security without additional checks.** |
 
 ### <a name="fieldInputFileImage"></a>fieldInputFileImage
 
@@ -110,7 +110,7 @@ Everything extends from the `fieldBase` class.
 
 | Parameter | Accepted Values | Default |  Functionality | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| deep | array | false | array of values for pre-built list | The array key is the field value. The array value is the field label. |
+| deep | array | false | Array of values for pre-built list | The array key is the field value. The array value is the field label. |
 
 ### <a name="fieldSelect"></a>fieldSelect
 
